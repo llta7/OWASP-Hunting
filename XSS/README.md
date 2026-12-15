@@ -77,7 +77,7 @@ No single technique solves XSS. Combine the controls below, and make sure every 
 - Test each insertion context with harmless data in an isolated environment, and re-test after framework, sanitizer or CSP changes
 
 **Related OWASP cheat sheets:** [Cross Site Scripting Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html), [DOM based XSS Prevention](https://cheatsheetseries.owasp.org/cheatsheets/DOM_based_XSS_Prevention_Cheat_Sheet.html), [Content Security Policy](https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html) and [Input Validation](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html). See also [CWE-79](https://cwe.mitre.org/data/definitions/79.html).
-
+- [OWASP Top 10:2021 A03 Injection](https://owasp.org/Top10/A03_2021-Injection/)
 ## Payloads
 See `xss-payloads.txt` for a comprehensive list of XSS payloads.
 
